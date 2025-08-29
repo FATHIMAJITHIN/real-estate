@@ -1,0 +1,29 @@
+ {% extends "detail.html" %}
+{% block content %}
+<head>
+<div class="container ">
+
+  
+</head>
+
+<h1>login successfully</h1>
+{% csrf_token %}
+
+
+<a  href="{% url 'create_property' %}"><button class="btn btn-primary">add property</button></a>
+
+</body>
+<style>
+.container {
+      background: url('/static/images/3bg.jpg') center center/cover no-repeat;
+      height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: black;
+      text-shadow: 2px 2px 4px #000;
+      width: 900vh;
+    }
+    </style>
+{% endblock %}    
+

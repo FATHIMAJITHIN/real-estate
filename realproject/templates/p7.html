@@ -1,0 +1,40 @@
+{% extends "detail.html" %}
+
+
+{% block content %}
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>property1</title>
+<div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="{% static "images/detail5.jpg"%}" class="d-block w-60" alt="First Image">
+    </div>
+    <div class="carousel-item">
+      <img src="{% static "images/detail12.jpg"%}"class="d-block w-60" alt="Second Image">
+    </div>
+    <div class="carousel-item">
+      <img src="{% static "images/bed3.jpg"%}" class="d-block w-60" alt="Third Image">
+    </div>
+  </div>
+
+  <!-- Previous & Next Buttons -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+<h1> property for sale</h1>
+<h5>well furnished</h5>
+<h5>2 bathroom attached bedroom</h5>
+<h5>1 fully furnished </h5>
+<h5>car parking area</h5>
+<h5>located at :trivandrum,near greenfields stadium</h5>
+{% endblock %}

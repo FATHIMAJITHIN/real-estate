@@ -1,0 +1,65 @@
+<body>
+
+
+<div class="container mt 3">
+
+      <form action="search" method="post" >
+
+          {% csrf_token %}
+          <a  href="{% url 'home' %}">back to home</a>
+      
+          <input type="text"name="location" class="form-control"placeholder="enter the place">
+          <input type="submit"value="search"class="btn btn-dark">
+
+          </form>
+      <h1> propertylist</h1>
+      <table class="table table-dark table=striped">
+            <thead>
+                  <tr>
+                  <th>title</th>
+                  <th>description</th>
+                  <th>price</th>
+                  <th>location</th>
+                  <th>image</th>
+                        
+                  </tr>
+            </thead>
+     
+            {% for data in info %}
+          <tr>
+            <th>{{data.title}}</th>
+            <th>{{data.description}}</th>
+            <th>{{data.price}}</th>
+            <th>{{data.location}}</th>
+    
+            <th><img src={{data.image.url}}></th>
+            <th>
+            <a href="{% url 'delete' data.id %}" class="btn btn-danger">Delete</a>
+            <a href="{% url 'edit' data.id %}" class="btn btn-warning">Edit</a>
+            </th>
+         </tr>
+      
+      {% endfor %}
+
+            </table>
+      
+
+       
+</body>
+<style>
+table {
+  font-family: arial, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+td, th {
+  border: 1px solid black;
+  text-align: left;
+  padding: 5px;
+}
+
+tr:nth-child(even) {
+  background-color: #dddddd;
+}
+</style>

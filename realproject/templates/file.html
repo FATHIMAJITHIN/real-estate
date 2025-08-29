@@ -1,0 +1,117 @@
+{% extends "detail.html" %}
+{% block content %}
+{% load static %}
+<head>
+  <meta charset="UTF-8">
+  <title>Real Estate </title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .card img {
+      width: 200px;
+      height: 200px;
+      padding: 10px;
+      border-radius: 10px;
+    }
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+  
+    body {
+            background-image: url("{% static 'images/newbg.webp' %}");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            min-height: 100vh;
+        }
+
+  </style>
+</head>
+<body>
+
+<div class="container mt-5">
+  <h2 class="text-center mb-4"><marquee>Featured Properties</marquee></h2>
+
+  
+    <!-- Carousel Items -->
+    <div class="container">
+      <div class="card">
+        <a href ={% url 'property1'%}>
+        <img src="{% static "images/hh1.jpeg" %}" class="d-block w-60" alt=""></a>
+      </div>
+         <div class="card">
+            <a href={% url 'property2' %}>
+        <img src="{% static "images/hh2.jpeg" %}" class="d-block w-60" alt=""></a>
+         </div>
+        <div class="card">
+               <a href={% url 'property3' %}>
+        <img src="{% static 'images/hh3.jpeg' %}" class="d-block w-60" alt=""></a>
+        </div>
+        <div class="card">
+               <a href={% url 'property4' %}>
+        <img src="{% static 'images/hh5.jpeg' %}" class="d-block w-60" alt=""></a>
+        </div>
+        <div class="card ">
+               <a href={% url 'property5' %}>
+        <img src="{% static 'images/hh6.jpeg' %}" class="d-block w-60" alt=""></a>
+        </div>
+        <div class="card">
+               <a href={% url 'property6' %}>
+        <img src="{% static 'images/hh7.jpeg' %}" class="d-block w-60" alt=""></a>
+        <br>
+        
+        </div> 
+        <div class="card">
+               <a href={% url 'property7' %}>
+        <img src="{% static 'images/hh8.jpeg' %}" class="d-block w-60" alt=""></a>
+        </div>
+
+        
+        <div class="card">
+               <a href={% url 'property8' %}>
+        <img src="{% static 'images/hh8.jpeg' %}" class="d-block w-60" alt=""></a>
+        </div>
+        
+        <div class="card">
+               <a href={% url 'property9' %}>
+        <img src="{% static 'images/hh9.jpeg' %}" class="d-block w-60" alt=""></a>
+        </div>
+        <div class="card">
+               <a href={% url 'property10' %}>
+        <img src="{% static 'images/plot1.jpeg' %}" class="d-block w-60" alt=""></a>
+        </div>
+        <div class="card">
+               <a href={% url 'property11' %}>
+        <img src="{% static 'images/plot2.jpeg' %}" class="d-block w-60" alt=""></a>
+        </div>
+        <div class="card">
+               <a href={% url 'property12' %}>
+        <img src="{% static 'images/plot3.jpeg' %}" class="d-block w-60" alt=""></a>
+        </div>
+        <div class="card">
+               <a href={% url 'property13' %}>
+        <img src="{% static 'images/plot4.jpeg' %}" class="d-block w-60" alt=""></a>
+        </div>
+        <div class="card">
+               <a href={% url 'property14' %}>
+        <img src="{% static 'images/plot5.jpeg' %}" class="d-block w-60" alt=""></a>
+        </div>
+        <div class="card">
+               <a href={% url 'property15' %}>
+        <img src="{% static 'images/plot6.jpeg' %}" class="d-block w-60" alt=""></a>
+        </div>
+        <div class="card">
+               <a href={% url 'property16' %}>
+        <img src="{% static 'images/plot7.jpeg' %}" class="d-block w-60" alt=""></a>
+        </div>
+        
+
+   </div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+{% endblock %}
